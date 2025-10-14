@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cybersecurity Certification Roadmap — 3×3</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="site-header">
+    <h1>Cybersecurity Certification Roadmap</h1>
+    <p class="tagline">Use this roadmap to plan your certification path.</p>
+    <p class="tagline">Click “Learn more” to see details on the same page.</p>
+  </header>
+
+  <main id="home">
+    <div id="gridCards" class="grid-3x3"></div>
+  </main>
+
+  <section id="detail" class="hidden" aria-live="polite">
+    <div class="detail-header">
+      <button id="btnBack" class="btn back" aria-label="Back to roadmap">← Back</button>
+      <h2 id="detailTitle"></h2>
+    </div>
+    <div id="detailBody"></div>
+  </section>
+
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
