@@ -1,27 +1,24 @@
-/* ===== THEME: neutral, cohesive ===== */
 :root{
-  /* Night mode base */
-  --bg: #0b0e14;            /* page background: deep charcoal/navy */
-  --text: #e9eef8;          /* primary text: soft off-white */
-  --muted: #a5b0c2;         /* secondary text: cool gray-blue */
+  --bg: #0b0e14;            
+  --text: #e9eef8;          
+  --muted: #a5b0c2;         
 
-  /* Cards */
-  --card-top: #151a23;      /* card gradient start (subtle) */
-  --card-bottom: #0f1420;   /* card gradient end */
-  --card-border: #232c3b;   /* card border */
+  /* CARDS */
+  --card-top: #151a23;      
+  --card-bottom: #0f1420;  
+  --card-border: #232c3b;   
 
-  /* Buttons */
-  --btn-bg: #161d29;        /* button bg */
-  --btn-border: #2d3a51;    /* button border */
-  --btn-border-hover: #7aa2ff; /* hover accent */
+  /* BUTTONS */
+  --btn-bg: #161d29;        
+  --btn-border: #2d3a51;    
+  --btn-border-hover: #7aa2ff; 
 
-  /* Learn-More panel (single box) */
-  --panel-top: #141a24;     /* panel gradient start */
-  --panel-bottom: #0f1621;  /* panel gradient end */
-  --panel-border: #243148;  /* panel border */
+  /* LEARN MORE */
+  --panel-top: #141a24;     
+  --panel-bottom: #0f1621;  
+  --panel-border: #243148;  
 }
 
-/* ===== BASE ===== */
 *{ box-sizing:border-box }
 html,body{ 
   height:auto;
@@ -37,7 +34,7 @@ body{
 .site-header{ text-align:center; padding: 1rem .75rem }
 .site-header .tagline{ color: var(--muted) }
 
-/* ===== GRID ===== */
+/* GRIDS */
 .grid-3x3{
   width:min(980px,92vw);
   margin:0 auto 2rem;
@@ -48,7 +45,7 @@ body{
   padding:8px;
 }
 
-/* ===== CARD ===== */
+/* CARDS */
 .card{
   background: linear-gradient(180deg, var(--card-top), var(--card-bottom) 32%);
   border: 1px solid var(--card-border);
@@ -69,7 +66,7 @@ body{
 .card h3{ margin:0; font-size:1.05rem }
 .card .desc{ margin:0; color: var(--muted); font-size:.95rem }
 
-/* ===== BADGES ===== */
+/* BADGES */
 .badges{ display:flex; gap:.4rem; flex-wrap:wrap }
 .badge{
   font-size: .78rem;
@@ -84,12 +81,12 @@ body{
   align-items: center;
   line-height: 1;
 }
-/* Difficulty colors (muted a bit but still distinct) */
+
 .badge.diff-easy { background:#0f1f16; color:#cfeede; border-color:#1b3c2f }
 .badge.diff-med  { background:#1f1a0f; color:#fff1cf; border-color:#3c321b }
 .badge.diff-hard { background:#2a1212; color:#ffd9d9; border-color:#522222 }
 
-/* ===== CTA ===== */
+/* CTA */
 .card .cta{ display:flex; justify-content:flex-end }
 .btn{
   background: var(--btn-bg);
@@ -102,14 +99,14 @@ body{
 }
 .btn:hover{ border-color: var(--btn-border-hover) }
 
-/* ===== LEARN MORE (single box w/ separators) ===== */
+/*  LEARN MORE */
 .hidden{ display:none }
 
 #detail{
   width:min(900px,92vw);
   margin:0 auto 3rem;
-  padding:2rem 0;           /* top/bottom breathing room around the box */
-  scroll-margin-top:80px;   /* for smooth scroll placement */
+  padding:2rem 0;           
+  scroll-margin-top:80px;   
 }
 .detail-header{ display:flex; align-items:center; gap:.75rem; margin-bottom:.25rem }
 #detailTitle{ margin:10px 0 }
@@ -137,7 +134,6 @@ body{
   margin: 0;
 }
 
-/* Key–value grid in Details */
 .kv{ display:grid; grid-template-columns:160px 1fr; gap:.35rem .8rem }
 .kv .k{ color: var(--muted) }
 /* Lists in the box */
